@@ -1,12 +1,12 @@
 # Methods
-## `:SetSound(sound, keepKeys, startStopwatchOnPlay)`
-## `:AddKey(timePosition, index)`
-## `:SetKeys(keys)`
-## `:RemoveKey(index)`
-## `:ToggleKey(disable, index, keepPosition)`
-## `:CheckRhythm()`
-## `:StopStopwatch()`
-## `:StartStopwatch()`
+## `void` `:SetSound(sound, keepKeys, startStopwatchOnPlay)`
+## `void` `:AddKey(timePosition, index)`
+## `void` `:SetKeys(keys)`
+## `void` `:RemoveKey(index)`
+## `void` `:ToggleKey(disable, index, keepPosition)`
+## `table` `:CheckRhythm()`
+## `void` `:StopStopwatch()`
+## `void` `:StartStopwatch()`
 
 # Events
 ## `.OnIdle()`
