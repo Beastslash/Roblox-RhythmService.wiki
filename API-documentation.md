@@ -42,7 +42,7 @@ Returns a table with accuracy data based on the current key.
 
 The table includes the following keys:
 
-* `Rating` (any, but probably a string of you're using the default tolerance levels) - A rating based on the tolerance level closest to the hit time. **This is `nil` if the hit time isn't in any tolerance range.**
+* `Rating` (number) - A rating based on the tolerance level closest to the hit time. **This is `nil` if the hit time isn't in any tolerance range.**
 * `GoalTime` (number) - The perfect time in seconds
 * `HitTime` (number) - The actual time in seconds
 
