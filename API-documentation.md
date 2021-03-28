@@ -28,13 +28,15 @@ Removes a key from the table
 * `index` (number) - Index of the key
 
 ## `void` `:ToggleKey(disable, index, keepPosition)`
-Enables a key 
+Enables a key. This method only works when the stopwatch is active.
 
-* `disable`
-* `index`
-* `keepPosition`
+* `disable` (boolean) - If true, the next key will be a priority. If there is no next key, `:Stop stopwatch()` will fire.
+* `index` (number, optional) - The key in question.
+* `keepPosition` (boolean, optional) - If true, the current key will not shift.
 
 ## `void` `:ResetKeys()`
+Reactivates all keys.
+
 ## `table` `:CheckRhythm()`
 ## `void` `:StopStopwatch()`
 ## `void` `:StartStopwatch()`
