@@ -1,12 +1,44 @@
 # Methods
 ## `void` `:SetSound(sound, keepKeys, startStopwatchOnPlay)`
+Stores a sound in the module.
+
+* `sound` (instance) - A Sound instance stored in the module.
+* `keepKeys` (boolean) - If true, the keys defined by `:SetKeys` or `:AddKey` will not be removed.
+* `startStopwatchOnPlay` (boolean) - If true, `:StartStopwatch` will be fired when the `sound` is `:Play()`'d
+
 ## `void` `:AddKey(timePosition, index)`
+Adds a key to the table.
+
+* `timePosition` (number) - A position in the sound
+* `index` (number, optional) - An index in the keys table to replace
+
 ## `void` `:SetKeys(keys)`
+Like `:AddKey`, but bulk-adds keys to the table.
+
+* `keys` (table) - A table of time positions
+
+**Example:**
+```lua
+RhythmService:SetKeys({0.2, 1, 5})
+```
+
 ## `void` `:RemoveKey(index)`
+Removes a key from the table
+
+* `index` (number) - Index of the key
+
 ## `void` `:ToggleKey(disable, index, keepPosition)`
+Enables a key 
+
+* `disable`
+* `index`
+* `keepPosition`
+
+## `void` `:ResetKeys()`
 ## `table` `:CheckRhythm()`
 ## `void` `:StopStopwatch()`
 ## `void` `:StartStopwatch()`
 
 # Events
 ## `.OnIdle()`
+Fires when CheckRhythm() isn't called and a key passes while the stopwatch is active.
