@@ -38,6 +38,14 @@ Enables a key. This method only works when the stopwatch is active.
 Reactivates all keys.
 
 ## `table` `:CheckRhythm()`
+Returns a table with accuracy data based on the current key.
+
+The table includes the following keys:
+
+* `Rating` (any, but probably a string of you're using the default tolerance levels) - A rating based on the tolerance level closest to the hit time
+* `GoalTime` (number) - The perfect time in seconds
+* `HitTime` (number) - The actual time in seconds
+
 ## `void` `:StopStopwatch()`
 ## `void` `:StartStopwatch()`
 
